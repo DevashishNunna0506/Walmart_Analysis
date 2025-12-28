@@ -1,0 +1,4 @@
+Required Libraries for this project:
+Pandas
+pymysql
+sqlalchemy
